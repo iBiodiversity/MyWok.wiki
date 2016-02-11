@@ -8,3 +8,5 @@
 
 ## 最近参考的项目
 GitBook <https://www.gitbook.com>  在线协作编辑电子的平台
+
+程序员常用的资料收集：<https://github.com/stanzhai/it-memo/blob/gh-pages/README.md>
